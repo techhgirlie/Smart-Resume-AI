@@ -1,0 +1,74 @@
+/*
+ * SmartResume AI — Global Base Styles
+ * Component-level styles are injected dynamically in App.jsx
+ * via a <style> tag (Google Fonts + keyframe animations).
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #03070f;
+  color: #f1f5f9;
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Remove default button / input browser chrome */
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Thin custom scrollbar (Webkit) */
+::-webkit-scrollbar        { width: 5px; height: 5px; }
+::-webkit-scrollbar-track  { background: rgba(255, 255, 255, 0.02); }
+::-webkit-scrollbar-thumb  { background: rgba(99, 102, 241, 0.35); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(99, 102, 241, 0.55); }
+
+/* Firefox */
+* { scrollbar-width: thin; scrollbar-color: rgba(99,102,241,.35) transparent; }
+
+/* Responsive typography helpers */
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+}
+
+/* Focus-visible ring for accessibility */
+:focus-visible {
+  outline: 2px solid rgba(99, 102, 241, 0.7);
+  outline-offset: 3px;
+  border-radius: 4px;
+}

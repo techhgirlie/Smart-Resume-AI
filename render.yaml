@@ -1,0 +1,32 @@
+# render.yaml — One-click deployment for SmartResume AI v2
+# https://render.com/docs/infrastructure-as-code
+
+services:
+  - type: web
+    name: smart-resume-ai-backend
+    runtime: python
+    plan: starter
+    buildCommand: |
+      pip install -r requirements_v2.txt
+      python -c "import nltk; nltk.download('punkt', quiet=True); nltk.download('stopwords', quiet=True)"
+    startCommand: gunicorn backend_v2:app -c gunicorn.conf.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: smart-resume-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        value: https://your-app.vercel.app
+      - key: ANTHROPIC_API_KEY
+        sync: false   # Set manually in Render dashboard (optional)
+
+databases:
+  - name: smart-resume-db
+    databaseName: smartresume
+    user: smartresume
+    plan: starter
