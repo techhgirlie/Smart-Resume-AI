@@ -18,22 +18,6 @@
 
 ---
 
-## ✨ What's New in v2
-
-| Feature | v1 | v2 |
-|---|---|---|
-| ATS Engine | Claude API | **Real NLP (regex + scoring)** |
-| File Upload | Text paste only | **PDF · DOCX · TXT drag-and-drop** |
-| Resume Heatmap | ❌ | **✅ Color-coded line analysis** |
-| Score Trends | ❌ | **✅ AreaChart across sessions** |
-| Toast Notifications | ❌ | **✅ Success / error / warning** |
-| API Dependency | Required | **Optional — works offline** |
-| Suggestion Quality | Generic | **Specific + actionable** |
-| Admin Dashboard | Basic | **Full stats + score distribution** |
-| Token Blocklist | ❌ | **✅ Secure JWT logout** |
-
----
-
 ## 🎯 Core Features
 
 ### 🔬 Real NLP ATS Engine (`ats_engine.py`)
