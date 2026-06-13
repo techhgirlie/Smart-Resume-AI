@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/Claude%20AI-Optional-5A67D8?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Deploy-Vercel%20%2B%20Render-black?style=for-the-badge" />
 
-# 🧠 SmartResume AI v2
+# 🧠 SmartResume AI 
 
 ### Production-Grade AI Resume Analyzer · Real NLP Engine · ATS Scorer · Resume Heatmap
 
